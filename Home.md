@@ -1,0 +1,3 @@
+Welcome to the SENTRY wiki!
+This is the Home page for the SENTRY project wiki. The goal of this project is to use the LinkWidth protocol to identify the VPN path and entry point. By adjusting link capacities and measuring traffic fluctuations to estimate bandwidth, the prober can map routes and detect potential changes in routing to a controlled destination server.
+This Wiki documents how set up the environment for the SENTRY project. It also documents how to set up the GNS3 topology and configure appliances within the topology.
